@@ -396,14 +396,13 @@ function generateInfoNotesHTML() {
         </div>
 
 <div class="info-note">
-    <h3>Happy Thanksgiving! </h3>
     <h3>This week dances: </h3> 
     <p>   <br>
    
         Tuesday:    Twenty Two, Cowgirls On, Baby I Wanna Know <br> 
-        Wednesday:  Closed for Thanksgiving   <br>
-        Thursday:   Closed for Thanksgiving   <br>
-        Friday/Saturday: For the Rest of Your Life, Blames on You, Hope Shes Drinking Tonight  <br>
+        Wednesday:  Dance With You, Long Road to Richond, A Rattlesnake Kiss <br>
+        Thursday:   After Party, I Got a Problem, One More   <br>
+        Friday/Saturday: Azizam, Straight Line, C.O.U.N.T.R.Y  <br>
     </p>
 </div>
 
