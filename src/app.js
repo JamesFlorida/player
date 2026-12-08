@@ -399,10 +399,12 @@ function generateInfoNotesHTML() {
     <h3>This week dances: </h3> 
     <p>   <br>
    
-        Tuesday:    Twenty Two, Cowgirls On, Baby I Wanna Know <br> 
-        Wednesday:  Dance With You, Long Road to Richond, A Rattlesnake Kiss <br>
+        Tuesday:    Wk1:Twenty Two, Cowgirls On, Baby I Wanna Know <br> 
+                    Wk2:Bar Cha Cha,Hoedown, Y Allsome <br>
+                    Wk3:Not at this Party, A Bar Song, Footloose Cowgirl <br>
+        Wednesday:  Dance with you, Country Tightrope, Like a Lasso <br>
         Thursday:   After Party, I Got a Problem, One More   <br>
-        Friday/Saturday: Azizam, Straight Line, C.O.U.N.T.R.Y  <br>
+        Friday/Saturday: Lights on Nobody,Take me to the Beach, Liar <br>
     </p>
 </div>
 
