@@ -5,12 +5,12 @@
 /* ============================================
    IMPORTS      
 ============================================ */
-import { danceData } from './venues/Stockyard/danceData-stockyard.js?v=11.15.26';
+import { danceData } from './venues/Stockyard/danceData-stockyard.js?v=12.16.26';
 // import { globalDanceList } from "./globalDanceList.js";
-import { venueDanceMap } from "./venues/Stockyard/venueDanceMap.js?v=11.15.26";
+import { venueDanceMap } from "./venues/Stockyard/venueDanceMap.js?v=12.16.26";
 import { venueConfig } from "./venues/Stockyard/venueConfig.js";
 import { venueEvents } from "./venues/Stockyard/venueEvents.js";
-import { savePlaylist, loadPlaylist, deletePlaylist } from './db.js?v=11.15.26';
+import { savePlaylist, loadPlaylist, deletePlaylist } from './db.js?v=12.16.26';
 
 navigator.storage && navigator.storage.persist();
 
@@ -18,7 +18,7 @@ navigator.storage && navigator.storage.persist();
    VERSION SYSTEM
 ============================================ */
 
-const RUNNING_APP_VERSION = "11.15.26";
+const RUNNING_APP_VERSION = "12.16.26";
 
 async function loadAppVersion() {
     window.APP_VERSION = RUNNING_APP_VERSION;
@@ -396,15 +396,15 @@ function generateInfoNotesHTML() {
         </div>
 
 <div class="info-note">
-    <h3>This week dances: No update posted by Stockyard as Of 12/15/26 for this week</h3> 
+    <h3>This week dances: </h3> 
     <p>   <br>
    
         Tuesday:...........1st: Twenty Two, Cowgirls On, Baby I Wanna Know <br> 
         ...................2nd: Bar Cha Cha,Hoedown, Y Allsome <br>
         ...................3rd: Not at this Party, A Bar Song, Footloose Cowgirl <br>
-        Wednesday:  (Last week) Dance with you, Country Tightrope, Like a Lasso <br>
-        Thursday:   (last week) After Party, I Got a Problem, One More   <br>
-        Friday/Saturday: (last week) Lights on Nobody,Take me to the Beach, Liar <br>
+        Wednesday:  Been By Now, Country Tightrope, Like a Lasso <br>
+        Thursday:   Memory Lane, Wild Cards,Two of Us <br>
+        Friday/Saturday: Liquor Talking, Around the Fire, Moses Roses <br>
     </p>
 </div>
 
