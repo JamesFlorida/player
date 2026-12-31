@@ -398,11 +398,11 @@ function generateInfoNotesHTML() {
 <div class="info-note">
     <h3>This week dances: </h3> 
     <p>   <br>
-        (No dances posted by Stockyard as of 8:00am 12/3126)
-        Tuesday 12/29 - Closed for Dance Floor Improvements
-        Wednesday 12/30 - Closed for Dance Floor Improvements
-        Thursday 12/31 - Closed for Dance Floor Improvements
-        Friday-Saturday - Open but no dances posted yet
+        (No dances posted by Stockyard as of 8:00am 12/31/26) <br>
+        Tuesday 12/29 - Closed for Dance Floor Improvements <br>
+        Wednesday 12/30 - Closed for Dance Floor Improvements <br>
+        Thursday 12/31 - Closed for Dance Floor Improvements <br>
+        Friday-Saturday - Open but no dances posted yet <br>
     </p>
 </div>
 
