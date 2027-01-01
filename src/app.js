@@ -5,12 +5,12 @@
 /* ============================================
    IMPORTS      
 ============================================ */
-import { danceData } from './venues/Stockyard/danceData-stockyard.js?v=12.31.26A';
+import { danceData } from './venues/Stockyard/danceData-stockyard.js?v=01.01.27';
 // import { globalDanceList } from "./globalDanceList.js";
-import { venueDanceMap } from "./venues/Stockyard/venueDanceMap.js?v=12.31.26A";
+import { venueDanceMap } from "./venues/Stockyard/venueDanceMap.js?v=01.01.27";
 import { venueConfig } from "./venues/Stockyard/venueConfig.js";
 import { venueEvents } from "./venues/Stockyard/venueEvents.js";
-import { savePlaylist, loadPlaylist, deletePlaylist } from './db.js?v=12.31.26A';
+import { savePlaylist, loadPlaylist, deletePlaylist } from './db.js?v=01.01.27';
 
 navigator.storage && navigator.storage.persist();
 
@@ -18,7 +18,7 @@ navigator.storage && navigator.storage.persist();
    VERSION SYSTEM
 ============================================ */
 
-const RUNNING_APP_VERSION = "12.31.26A";
+const RUNNING_APP_VERSION = "01.01.27";
 
 async function loadAppVersion() {
     window.APP_VERSION = RUNNING_APP_VERSION;
@@ -398,11 +398,10 @@ function generateInfoNotesHTML() {
 <div class="info-note">
     <h3>This week dances: </h3> 
     <p>   <br>
-        (No dances posted by Stockyard as of 8:00am 12/31/26) <br>
         Tuesday 12/29 - Closed for Dance Floor Improvements <br>
         Wednesday 12/30 - Closed for Dance Floor Improvements <br>
         Thursday 12/31 - Closed for Dance Floor Improvements <br>
-        Friday-Saturday - Open but no dances posted yet <br>
+        Friday-Saturday - Kingdom of Fear, Rampampam, Whiskey or Wine <br>
     </p>
 </div>
 
